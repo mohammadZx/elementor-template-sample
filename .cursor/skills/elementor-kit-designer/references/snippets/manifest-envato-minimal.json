@@ -1,0 +1,68 @@
+{
+  "manifest_version": "1.0.23",
+  "title": "My Template Kit",
+  "page_builder": "elementor",
+  "kit_version": "1.0.0",
+  "templates": [
+    {
+      "name": "Global Kit Styles",
+      "source": "templates/global.json",
+      "type": "section",
+      "category": "page",
+      "metadata": {
+        "template_type": "global-styles",
+        "include_in_zip": "1"
+      },
+      "elementor_pro_required": false
+    },
+    {
+      "name": "Home",
+      "source": "templates/home.json",
+      "type": "page",
+      "category": "page",
+      "metadata": {
+        "template_type": "single-page",
+        "include_in_zip": "1",
+        "wp_page_template": "elementor_header_footer"
+      },
+      "elementor_pro_required": false
+    },
+    {
+      "name": "Header",
+      "source": "templates/header.json",
+      "type": "section",
+      "category": "section",
+      "metadata": {
+        "template_type": "section-header",
+        "include_in_zip": "1"
+      },
+      "elementor_pro_required": true
+    },
+    {
+      "name": "Footer",
+      "source": "templates/footer.json",
+      "type": "section",
+      "category": "section",
+      "metadata": {
+        "template_type": "section-footer",
+        "include_in_zip": "1"
+      },
+      "elementor_pro_required": true
+    }
+  ],
+  "required_plugins": [
+    {
+      "name": "Elementor",
+      "version": "3.35.7",
+      "file": "elementor/elementor.php",
+      "author": "Elementor.com"
+    },
+    {
+      "name": "Elementor Pro",
+      "version": "3.35.7",
+      "file": "elementor-pro/elementor-pro.php",
+      "author": "Elementor.com"
+    }
+  ],
+  "images": []
+}
