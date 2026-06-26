@@ -1,0 +1,23 @@
+{
+  "id": "ibx0001",
+  "elType": "widget",
+  "widgetType": "icon-box",
+  "isInner": false,
+  "settings": {
+    "selected_icon": {"value": "fas fa-bolt", "library": "fa-solid"},
+    "title_text": "Feature title",
+    "description_text": "Short supporting description for this feature.",
+    "position": "right",
+    "text_align": "right",
+    "text_align_mobile": "center",
+    "view": "framed",
+    "shape": "square",
+    "icon_size": {"unit": "px", "size": 24, "sizes": []},
+    "__globals__": {
+      "primary_color": "globals/colors?id=primary",
+      "title_color": "globals/colors?id=text",
+      "title_typography_typography": "globals/typography?id=accent"
+    }
+  },
+  "elements": []
+}

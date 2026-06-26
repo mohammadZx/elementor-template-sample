@@ -1,0 +1,69 @@
+{
+  "manifest_version": "1.0.23",
+  "title": "My Elementor Template Kit",
+  "page_builder": "elementor",
+  "kit_version": "1.0.0",
+  "templates": [
+    {
+      "name": "Global Kit Styles",
+      "screenshot": "screenshots/global-kit-styles.jpg",
+      "source": "templates/global.json",
+      "preview_url": "https://example.com",
+      "type": "section",
+      "category": "page",
+      "metadata": {
+        "template_type": "global-styles",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "additional_template_information": [
+          "These are the global theme styles configured through the Elementor Theme Styles area."
+        ]
+      },
+      "elementor_pro_required": false
+    },
+    {
+      "name": "Header",
+      "screenshot": "screenshots/header.jpg",
+      "source": "templates/header.json",
+      "preview_url": "https://example.com/header/",
+      "type": "section",
+      "category": "section",
+      "metadata": {"template_type": "section-header", "include_in_zip": "1", "elementor_pro_required": null},
+      "elementor_pro_required": false
+    },
+    {
+      "name": "Footer",
+      "screenshot": "screenshots/footer.jpg",
+      "source": "templates/footer.json",
+      "preview_url": "https://example.com/footer/",
+      "type": "section",
+      "category": "section",
+      "metadata": {"template_type": "section-footer", "include_in_zip": "1", "elementor_pro_required": null},
+      "elementor_pro_required": false
+    },
+    {
+      "name": "Home",
+      "screenshot": "screenshots/home.jpg",
+      "source": "templates/home.json",
+      "preview_url": "https://example.com/home/",
+      "type": "page",
+      "category": "page",
+      "metadata": {"template_type": "single-page", "include_in_zip": "1", "elementor_pro_required": null},
+      "elementor_pro_required": false
+    }
+  ],
+  "required_plugins": [
+    {"name": "Elementor", "version": "3.35.0", "file": "elementor/elementor.php", "author": "Elementor.com"}
+  ],
+  "images": [
+    {
+      "filename": "home-hero.jpg",
+      "thumbnail_url": "https://example.com/wp-content/uploads/home-hero-800x534.jpg",
+      "templates": [{"source": "templates/home.json", "name": "Home"}],
+      "filesize": 120000,
+      "dimensions": [1600, 1067],
+      "image_source": "cc0",
+      "image_urls": "https://example.com/"
+    }
+  ]
+}

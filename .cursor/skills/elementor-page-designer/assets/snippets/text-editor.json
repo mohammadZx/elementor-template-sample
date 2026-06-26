@@ -1,0 +1,16 @@
+{
+  "id": "txt0001",
+  "elType": "widget",
+  "widgetType": "text-editor",
+  "isInner": false,
+  "settings": {
+    "editor": "<p>Replace this with your paragraph copy. Inline HTML is allowed.</p>",
+    "align": "right",
+    "align_mobile": "center",
+    "__globals__": {
+      "text_color": "globals/colors?id=text",
+      "typography_typography": "globals/typography?id=text"
+    }
+  },
+  "elements": []
+}

@@ -1,0 +1,17 @@
+{
+  "id": "hdg0001",
+  "elType": "widget",
+  "widgetType": "heading",
+  "isInner": false,
+  "settings": {
+    "title": "Section heading",
+    "header_size": "h2",
+    "align": "right",
+    "align_mobile": "center",
+    "__globals__": {
+      "typography_typography": "globals/typography?id=secondary",
+      "title_color": "globals/colors?id=primary"
+    }
+  },
+  "elements": []
+}

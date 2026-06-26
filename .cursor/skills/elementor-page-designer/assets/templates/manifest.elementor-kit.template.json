@@ -1,0 +1,68 @@
+{
+  "name": "my-elementor-kit",
+  "title": "My Elementor Kit",
+  "description": "A full-site Elementor kit.",
+  "author": "Site Admin",
+  "version": "1.0",
+  "elementor_version": "3.35.0",
+  "created": "2026-01-01 00:00:00",
+  "thumbnail": false,
+  "site": "https://example.com",
+  "site-settings": [
+    "global-colors",
+    "global-typography",
+    "theme-style-typography",
+    "theme-style-buttons",
+    "theme-style-images",
+    "theme-style-form-fields",
+    "settings-background",
+    "settings-layout",
+    "settings-custom-css",
+    "hello-settings-header",
+    "hello-settings-footer"
+  ],
+  "plugins": [
+    {"name": "Elementor", "plugin": "elementor/elementor", "pluginUri": "https://elementor.com/", "version": "3.35.0"}
+  ],
+  "templates": {
+    "23": {
+      "title": "Header",
+      "doc_type": "header",
+      "thumbnail": false,
+      "location": "header",
+      "conditions": [{"type": "include", "name": "general", "sub_name": "", "sub_id": ""}]
+    },
+    "28": {
+      "title": "Footer",
+      "doc_type": "footer",
+      "thumbnail": false,
+      "location": "footer",
+      "conditions": [{"type": "include", "name": "general", "sub_name": "", "sub_id": ""}]
+    },
+    "59": {"title": "Home", "doc_type": "page", "thumbnail": false}
+  },
+  "taxonomies": {
+    "post": ["category", "post_tag"],
+    "nav_menu_item": ["nav_menu"]
+  },
+  "content": {
+    "post": [],
+    "page": {
+      "200": {
+        "title": "Home",
+        "excerpt": "",
+        "doc_type": "wp-page",
+        "thumbnail": false,
+        "url": "https://example.com/",
+        "terms": [],
+        "show_on_front": true
+      }
+    }
+  },
+  "wp-content": {
+    "post": [],
+    "page": [],
+    "nav_menu_item": []
+  },
+  "custom-post-type-title": {}
+}
