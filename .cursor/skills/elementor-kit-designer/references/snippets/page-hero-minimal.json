@@ -1,0 +1,87 @@
+{
+  "version": "0.4",
+  "title": "Home",
+  "type": "page",
+  "metadata": {
+    "template_type": "single-page",
+    "include_in_zip": "1",
+    "wp_page_template": "elementor_header_footer"
+  },
+  "content": [
+    {
+      "id": "hero0001",
+      "settings": {
+        "flex_direction": "column",
+        "flex_align_items": "center",
+        "padding": { "unit": "px", "top": "120", "right": "20", "bottom": "120", "left": "20", "isLinked": false },
+        "padding_mobile": { "unit": "px", "top": "80", "right": "20", "bottom": "80", "left": "20", "isLinked": true },
+        "__globals__": { "background_color": "globals/colors?id=e4f5g6h" }
+      },
+      "elements": [
+        {
+          "id": "hero0002",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_align_items": "center",
+            "flex_gap": { "column": "20", "row": "20", "isLinked": true, "unit": "px", "size": 20 }
+          },
+          "elements": [
+            {
+              "id": "hero0003",
+              "settings": {
+                "title": "Welcome to Our Website",
+                "header_size": "h1",
+                "align": "center",
+                "__globals__": {
+                  "title_color": "globals/colors?id=secondary",
+                  "typography_typography": "globals/typography?id=primary"
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "hero0004",
+              "settings": {
+                "editor": "<p>Build amazing experiences with Elementor.</p>",
+                "align": "center",
+                "__globals__": {
+                  "text_color": "globals/colors?id=text",
+                  "typography_typography": "globals/typography?id=text"
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "text-editor",
+              "elType": "widget"
+            },
+            {
+              "id": "hero0005",
+              "settings": {
+                "text": "Get Started",
+                "link": { "url": "#contact", "is_external": false, "nofollow": false },
+                "__globals__": {
+                  "button_text_color": "globals/colors?id=accent",
+                  "background_color": "globals/colors?id=a1b2c3d",
+                  "typography_typography": "globals/typography?id=btn0001"
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "button",
+              "elType": "widget"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        }
+      ],
+      "isInner": false,
+      "elType": "container"
+    }
+  ],
+  "page_settings": []
+}
