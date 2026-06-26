@@ -1,0 +1,19 @@
+{
+  "id": "cnt0001",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+    "content_width": "boxed",
+    "boxed_width": {"unit": "px", "size": 1290, "sizes": []},
+    "flex_direction": "row",
+    "flex_direction_tablet": "column",
+    "flex_gap": {"unit": "px", "size": 24, "top": "24", "right": "0", "bottom": "24", "left": "0", "isLinked": true},
+    "flex_justify_content": "space-between",
+    "flex_align_items": "center",
+    "padding": {"unit": "px", "top": "80", "right": "0", "bottom": "80", "left": "0", "isLinked": false},
+    "padding_mobile": {"unit": "px", "top": "40", "right": "16", "bottom": "40", "left": "16", "isLinked": false},
+    "background_background": "classic",
+    "__globals__": {"background_color": "globals/colors?id=secondary"}
+  },
+  "elements": []
+}

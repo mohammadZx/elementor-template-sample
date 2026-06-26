@@ -1,0 +1,64 @@
+{
+  "version": "0.4",
+  "title": "Footer",
+  "type": "section",
+  "metadata": {
+    "template_type": "section-footer",
+    "include_in_zip": "1",
+    "elementor_pro_required": null
+  },
+  "content": [
+    {
+      "id": "ftrwrap1",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {"unit": "px", "size": 1290, "sizes": []},
+        "flex_direction": "row",
+        "flex_direction_tablet": "column",
+        "flex_justify_content": "space-between",
+        "flex_align_items": "center",
+        "flex_gap": {"unit": "px", "size": 24, "top": "24", "right": "0", "bottom": "24", "left": "0", "isLinked": true},
+        "padding": {"unit": "px", "top": "48", "right": "0", "bottom": "48", "left": "0", "isLinked": false},
+        "__globals__": {"background_color": "globals/colors?id=secondary"}
+      },
+      "elements": [
+        {
+          "id": "ftrcopy1",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "isInner": false,
+          "settings": {
+            "editor": "<p>&copy; 2026 Your Company. All rights reserved.</p>",
+            "__globals__": {
+              "text_color": "globals/colors?id=text",
+              "typography_typography": "globals/typography?id=text"
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "ftrsoc01",
+          "elType": "widget",
+          "widgetType": "social-icons",
+          "isInner": false,
+          "settings": {
+            "social_icon_list": [
+              {"social_icon": {"value": "fab fa-instagram", "library": "fa-brands"}, "_id": "fso0001", "link": {"url": "https://instagram.com/"}},
+              {"social_icon": {"value": "fab fa-linkedin-in", "library": "fa-brands"}, "_id": "fso0002", "link": {"url": "https://linkedin.com/"}}
+            ],
+            "shape": "circle",
+            "icon_size": {"unit": "px", "size": 16, "sizes": []},
+            "__globals__": {
+              "icon_primary_color": "globals/colors?id=primary",
+              "icon_secondary_color": "globals/colors?id=accent"
+            }
+          },
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "page_settings": {}
+}

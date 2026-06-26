@@ -1,0 +1,10 @@
+{
+  "id": "htm0001",
+  "elType": "widget",
+  "widgetType": "html",
+  "isInner": false,
+  "settings": {
+    "html": "<div class=\"ek-custom\"><h3>Custom block</h3><p>Edit this HTML/CSS/JS island.</p></div>\n<style>.ek-custom{padding:24px;border-radius:12px;background:#0E121D;color:#fff}.ek-custom h3{margin:0 0 8px}</style>\n<script>document.querySelectorAll('.ek-custom').forEach(function(el){el.addEventListener('click',function(){el.classList.toggle('is-active');});});</script>"
+  },
+  "elements": []
+}
