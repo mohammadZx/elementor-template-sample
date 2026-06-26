@@ -1,0 +1,1510 @@
+{
+    "manifest_version": "1.0.23",
+    "title": "Hubnest - Template kit for Coworking Space",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/preview.creativemox.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Hubnest - Homepage 2",
+            "screenshot": "screenshots\/hubnest-homepage-2.jpg",
+            "source": "templates\/hubnest-homepage-2.json",
+            "preview_url": "https:\/\/preview.creativemox.com\/hubnest\/?elementor_library=hubnest-homepage-2",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "page",
+                "additional_template_information": [
+                    "This is a \"Page\" template for Elementor Pro."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Hubnest - Homepage",
+            "screenshot": "screenshots\/hubnest-homepage.jpg",
+            "source": "templates\/hubnest-homepage.json",
+            "preview_url": "https:\/\/preview.creativemox.com\/hubnest\/?elementor_library=hubnest-homepage",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "page",
+                "additional_template_information": [
+                    "This is a \"Page\" template for Elementor Pro."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Hubnest - Detail Workspace",
+            "screenshot": "screenshots\/hubnest-detail-workspace.jpg",
+            "source": "templates\/hubnest-detail-workspace.json",
+            "preview_url": "https:\/\/preview.creativemox.com\/hubnest\/?elementor_library=hubnest-detail-workspace",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "page",
+                "additional_template_information": [
+                    "This is a \"Page\" template for Elementor Pro."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Hubnest - Workspaces",
+            "screenshot": "screenshots\/hubnest-workspaces.jpg",
+            "source": "templates\/hubnest-workspaces.json",
+            "preview_url": "https:\/\/preview.creativemox.com\/hubnest\/?elementor_library=hubnest-workspaces",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "page",
+                "additional_template_information": [
+                    "This is a \"Page\" template for Elementor Pro."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Hubnest - About us",
+            "screenshot": "screenshots\/hubnest-about-us.jpg",
+            "source": "templates\/hubnest-about-us.json",
+            "preview_url": "https:\/\/preview.creativemox.com\/hubnest\/?elementor_library=hubnest-about-us",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "page",
+                "additional_template_information": [
+                    "This is a \"Page\" template for Elementor Pro."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Hubnest - Pricing plan",
+            "screenshot": "screenshots\/hubnest-pricing-plan.jpg",
+            "source": "templates\/hubnest-pricing-plan.json",
+            "preview_url": "https:\/\/preview.creativemox.com\/hubnest\/?elementor_library=hubnest-pricing-plan",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "page",
+                "additional_template_information": [
+                    "This is a \"Page\" template for Elementor Pro."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Hubnest - Team",
+            "screenshot": "screenshots\/hubnest-team.jpg",
+            "source": "templates\/hubnest-team.json",
+            "preview_url": "https:\/\/preview.creativemox.com\/hubnest\/?elementor_library=hubnest-team",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "page",
+                "additional_template_information": [
+                    "This is a \"Page\" template for Elementor Pro."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Hubnest - FAQ",
+            "screenshot": "screenshots\/hubnest-faq.jpg",
+            "source": "templates\/hubnest-faq.json",
+            "preview_url": "https:\/\/preview.creativemox.com\/hubnest\/?elementor_library=hubnest-faq",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "page",
+                "additional_template_information": [
+                    "This is a \"Page\" template for Elementor Pro."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Hubnest - Contact us",
+            "screenshot": "screenshots\/hubnest-contact-us.jpg",
+            "source": "templates\/hubnest-contact-us.json",
+            "preview_url": "https:\/\/preview.creativemox.com\/hubnest\/?elementor_library=hubnest-contact-us",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "page",
+                "additional_template_information": [
+                    "This is a \"Page\" template for Elementor Pro."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Hubnest - Error 404",
+            "screenshot": "screenshots\/hubnest-error-404.jpg",
+            "source": "templates\/hubnest-error-404.json",
+            "preview_url": "https:\/\/preview.creativemox.com\/hubnest\/?elementor_library=hubnest-error-404",
+            "type": "error-404",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-404",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "error-404",
+                "elementor_pro_conditions": [
+                    "include\/singular\/not_found404"
+                ],
+                "additional_template_information": [
+                    "This is a \"Error 404\" template for Elementor Pro.",
+                    "This template will display on: 404 Page."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Hubnest - Single post",
+            "screenshot": "screenshots\/hubnest-single-post.jpg",
+            "source": "templates\/hubnest-single-post.json",
+            "preview_url": "https:\/\/preview.creativemox.com\/hubnest\/?elementor_library=hubnest-single-post",
+            "type": "single-post",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "single-post",
+                "elementor_pro_conditions": [
+                    "include\/singular\/post"
+                ],
+                "additional_template_information": [
+                    "This is a \"Single Post\" template for Elementor Pro.",
+                    "This template will display on: Posts."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Hubnest - Blog Archive",
+            "screenshot": "screenshots\/hubnest-blog-archive.jpg",
+            "source": "templates\/hubnest-blog-archive.json",
+            "preview_url": "https:\/\/preview.creativemox.com\/hubnest\/?elementor_library=hubnest-blog-archive",
+            "type": "archive",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-404",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "archive",
+                "elementor_pro_conditions": [
+                    "include\/archive"
+                ],
+                "additional_template_information": [
+                    "This is a \"Archive\" template for Elementor Pro.",
+                    "This template will display on: All Archives."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Hubnest - Footer",
+            "screenshot": "screenshots\/hubnest-footer.jpg",
+            "source": "templates\/hubnest-footer.json",
+            "preview_url": "https:\/\/preview.creativemox.com\/hubnest\/?elementor_library=hubnest-footer",
+            "type": "footer",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "footer",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Footer\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Hubnest - Header",
+            "screenshot": "screenshots\/hubnest-header.jpg",
+            "source": "templates\/hubnest-header.json",
+            "preview_url": "https:\/\/preview.creativemox.com\/hubnest\/?elementor_library=hubnest-header",
+            "type": "header",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "header",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Header\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "ElementsKit Lite",
+            "version": "3.3.2",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Skyboot Custom Icons for Elementor - Elementor Icons library",
+            "version": "1.0.8",
+            "file": "skyboot-custom-icons-for-elementor\/skyboot-custom-icons-for-elementor.php",
+            "author": "Skybootstrap"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.25.10",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "Elementor Pro",
+            "version": "3.25.2",
+            "file": "elementor-pro\/elementor-pro.php",
+            "author": "Elementor.com"
+        }
+    ],
+    "images": [
+        {
+            "filename": "bg_img_3-1.png",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/bg_img_3-1.png",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                }
+            ],
+            "filesize": 17950,
+            "dimensions": [
+                640,
+                623
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "interior-of-modern-office-room-3d-rendering.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/interior-of-modern-office-room-3d-rendering-800x450.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                }
+            ],
+            "filesize": 181708,
+            "dimensions": [
+                1280,
+                721
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-CJVSF2F"
+        },
+        {
+            "filename": "bg_img_2.png",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/bg_img_2.png",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                },
+                {
+                    "source": "templates\/hubnest-detail-workspace.json",
+                    "name": "Hubnest - Detail Workspace"
+                },
+                {
+                    "source": "templates\/hubnest-workspaces.json",
+                    "name": "Hubnest - Workspaces"
+                }
+            ],
+            "filesize": 13003,
+            "dimensions": [
+                264,
+                300
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "creative-room-coworking-space-with-cushions-and-chairs-on-artificial-grass-in-office.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/creative-room-coworking-space-with-cushions-and-chairs-on-artificial-grass-in-office-800x532.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                },
+                {
+                    "source": "templates\/hubnest-about-us.json",
+                    "name": "Hubnest - About us"
+                },
+                {
+                    "source": "templates\/hubnest-team.json",
+                    "name": "Hubnest - Team"
+                }
+            ],
+            "filesize": 213328,
+            "dimensions": [
+                1280,
+                852
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-DY326A3"
+        },
+        {
+            "filename": "modern-office-space.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/modern-office-space-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                },
+                {
+                    "source": "templates\/hubnest-workspaces.json",
+                    "name": "Hubnest - Workspaces"
+                }
+            ],
+            "filesize": 167328,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-XZS6C29"
+        },
+        {
+            "filename": "a-dedicated-professional-woman-is-diligently-working-at-her-desk-in-a-modern-office.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/a-dedicated-professional-woman-is-diligently-working-at-her-desk-in-a-modern-office-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                },
+                {
+                    "source": "templates\/hubnest-detail-workspace.json",
+                    "name": "Hubnest - Detail Workspace"
+                },
+                {
+                    "source": "templates\/hubnest-workspaces.json",
+                    "name": "Hubnest - Workspaces"
+                }
+            ],
+            "filesize": 99769,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-9FQCK4N"
+        },
+        {
+            "filename": "online-virtual-meeting-successful-caucasian-businessman-sitting-in-office-having-video.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/online-virtual-meeting-successful-caucasian-businessman-sitting-in-office-having-video-800x532.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                },
+                {
+                    "source": "templates\/hubnest-workspaces.json",
+                    "name": "Hubnest - Workspaces"
+                }
+            ],
+            "filesize": 129467,
+            "dimensions": [
+                1280,
+                851
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-8XM3HVF"
+        },
+        {
+            "filename": "interior-of-reception-and-meeting-room-3d-illustration.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/interior-of-reception-and-meeting-room-3d-illustration-800x600.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                },
+                {
+                    "source": "templates\/hubnest-workspaces.json",
+                    "name": "Hubnest - Workspaces"
+                }
+            ],
+            "filesize": 146437,
+            "dimensions": [
+                1280,
+                960
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-JB4WSAF"
+        },
+        {
+            "filename": "empty-office-space.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/empty-office-space-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                },
+                {
+                    "source": "templates\/hubnest-workspaces.json",
+                    "name": "Hubnest - Workspaces"
+                },
+                {
+                    "source": "templates\/hubnest-about-us.json",
+                    "name": "Hubnest - About us"
+                }
+            ],
+            "filesize": 182577,
+            "dimensions": [
+                1280,
+                854
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-2JMAQCE"
+        },
+        {
+            "filename": "colleagues-congratulating-an-african-woman-in-a-coworking.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/colleagues-congratulating-an-african-woman-in-a-coworking-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                },
+                {
+                    "source": "templates\/hubnest-workspaces.json",
+                    "name": "Hubnest - Workspaces"
+                },
+                {
+                    "source": "templates\/hubnest-team.json",
+                    "name": "Hubnest - Team"
+                },
+                {
+                    "source": "templates\/hubnest-faq.json",
+                    "name": "Hubnest - FAQ"
+                }
+            ],
+            "filesize": 159592,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-QLF4X7Y"
+        },
+        {
+            "filename": "colorful-business-co-working-space-and-meeting-and-kitchen-pantry-on-high-rise-office-building.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/colorful-business-co-working-space-and-meeting-and-kitchen-pantry-on-high-rise-office-building-800x600.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                },
+                {
+                    "source": "templates\/hubnest-detail-workspace.json",
+                    "name": "Hubnest - Detail Workspace"
+                },
+                {
+                    "source": "templates\/hubnest-workspaces.json",
+                    "name": "Hubnest - Workspaces"
+                }
+            ],
+            "filesize": 249923,
+            "dimensions": [
+                1280,
+                960
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-KY4KB5U"
+        },
+        {
+            "filename": "map_1.png",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/map_1.png",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                },
+                {
+                    "source": "templates\/hubnest-detail-workspace.json",
+                    "name": "Hubnest - Detail Workspace"
+                }
+            ],
+            "filesize": 13988,
+            "dimensions": [
+                246,
+                284
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/business-dotted-world-map-KAKTEK5"
+        },
+        {
+            "filename": "bg_img2-1.png",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/bg_img2-1.png",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-about-us.json",
+                    "name": "Hubnest - About us"
+                },
+                {
+                    "source": "templates\/hubnest-pricing-plan.json",
+                    "name": "Hubnest - Pricing plan"
+                },
+                {
+                    "source": "templates\/hubnest-team.json",
+                    "name": "Hubnest - Team"
+                }
+            ],
+            "filesize": 17227,
+            "dimensions": [
+                640,
+                623
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "group-of-young-multiracial-business-people-sitting-at-desk-in-the-modern-coworking-space-looking-at.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/group-of-young-multiracial-business-people-sitting-at-desk-in-the-modern-coworking-space-looking-at-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-team.json",
+                    "name": "Hubnest - Team"
+                }
+            ],
+            "filesize": 157962,
+            "dimensions": [
+                1280,
+                854
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-XMT7UBJ"
+        },
+        {
+            "filename": "1.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-team.json",
+                    "name": "Hubnest - Team"
+                }
+            ],
+            "filesize": 20084,
+            "dimensions": [
+                378,
+                378
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/a-cropped-shot-of-people-from-different-countries--AK3VTBZ"
+        },
+        {
+            "filename": "7.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/7.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-team.json",
+                    "name": "Hubnest - Team"
+                }
+            ],
+            "filesize": 16797,
+            "dimensions": [
+                374,
+                374
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/a-cropped-shot-of-people-from-different-countries--AK3VTBZ"
+        },
+        {
+            "filename": "5.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/5.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-team.json",
+                    "name": "Hubnest - Team"
+                }
+            ],
+            "filesize": 22801,
+            "dimensions": [
+                374,
+                374
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/a-cropped-shot-of-people-from-different-countries--AK3VTBZ"
+        },
+        {
+            "filename": "13.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/13.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-team.json",
+                    "name": "Hubnest - Team"
+                }
+            ],
+            "filesize": 25005,
+            "dimensions": [
+                376,
+                376
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/a-cropped-shot-of-people-from-different-countries--AK3VTBZ"
+        },
+        {
+            "filename": "bg_img_1.png",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/bg_img_1.png",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                },
+                {
+                    "source": "templates\/hubnest-detail-workspace.json",
+                    "name": "Hubnest - Detail Workspace"
+                },
+                {
+                    "source": "templates\/hubnest-workspaces.json",
+                    "name": "Hubnest - Workspaces"
+                },
+                {
+                    "source": "templates\/hubnest-about-us.json",
+                    "name": "Hubnest - About us"
+                }
+            ],
+            "filesize": 25408,
+            "dimensions": [
+                460,
+                524
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "logo_accufirm.png",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/logo_accufirm.png",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                },
+                {
+                    "source": "templates\/hubnest-detail-workspace.json",
+                    "name": "Hubnest - Detail Workspace"
+                },
+                {
+                    "source": "templates\/hubnest-workspaces.json",
+                    "name": "Hubnest - Workspaces"
+                },
+                {
+                    "source": "templates\/hubnest-about-us.json",
+                    "name": "Hubnest - About us"
+                },
+                {
+                    "source": "templates\/hubnest-pricing-plan.json",
+                    "name": "Hubnest - Pricing plan"
+                },
+                {
+                    "source": "templates\/hubnest-contact-us.json",
+                    "name": "Hubnest - Contact us"
+                }
+            ],
+            "filesize": 19454,
+            "dimensions": [
+                672,
+                150
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "logo_bloomly.png",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/logo_bloomly.png",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                },
+                {
+                    "source": "templates\/hubnest-detail-workspace.json",
+                    "name": "Hubnest - Detail Workspace"
+                },
+                {
+                    "source": "templates\/hubnest-workspaces.json",
+                    "name": "Hubnest - Workspaces"
+                },
+                {
+                    "source": "templates\/hubnest-about-us.json",
+                    "name": "Hubnest - About us"
+                },
+                {
+                    "source": "templates\/hubnest-pricing-plan.json",
+                    "name": "Hubnest - Pricing plan"
+                },
+                {
+                    "source": "templates\/hubnest-contact-us.json",
+                    "name": "Hubnest - Contact us"
+                }
+            ],
+            "filesize": 26039,
+            "dimensions": [
+                626,
+                200
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "logo_brighto.png",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/logo_brighto.png",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                },
+                {
+                    "source": "templates\/hubnest-detail-workspace.json",
+                    "name": "Hubnest - Detail Workspace"
+                },
+                {
+                    "source": "templates\/hubnest-workspaces.json",
+                    "name": "Hubnest - Workspaces"
+                },
+                {
+                    "source": "templates\/hubnest-about-us.json",
+                    "name": "Hubnest - About us"
+                },
+                {
+                    "source": "templates\/hubnest-pricing-plan.json",
+                    "name": "Hubnest - Pricing plan"
+                },
+                {
+                    "source": "templates\/hubnest-contact-us.json",
+                    "name": "Hubnest - Contact us"
+                }
+            ],
+            "filesize": 21427,
+            "dimensions": [
+                566,
+                150
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "logo_digancy.png",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/logo_digancy.png",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                },
+                {
+                    "source": "templates\/hubnest-detail-workspace.json",
+                    "name": "Hubnest - Detail Workspace"
+                },
+                {
+                    "source": "templates\/hubnest-workspaces.json",
+                    "name": "Hubnest - Workspaces"
+                },
+                {
+                    "source": "templates\/hubnest-about-us.json",
+                    "name": "Hubnest - About us"
+                },
+                {
+                    "source": "templates\/hubnest-pricing-plan.json",
+                    "name": "Hubnest - Pricing plan"
+                },
+                {
+                    "source": "templates\/hubnest-contact-us.json",
+                    "name": "Hubnest - Contact us"
+                }
+            ],
+            "filesize": 8107,
+            "dimensions": [
+                385,
+                111
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "Logo_ecoscape.png",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/Logo_ecoscape.png",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                },
+                {
+                    "source": "templates\/hubnest-detail-workspace.json",
+                    "name": "Hubnest - Detail Workspace"
+                },
+                {
+                    "source": "templates\/hubnest-workspaces.json",
+                    "name": "Hubnest - Workspaces"
+                },
+                {
+                    "source": "templates\/hubnest-about-us.json",
+                    "name": "Hubnest - About us"
+                },
+                {
+                    "source": "templates\/hubnest-pricing-plan.json",
+                    "name": "Hubnest - Pricing plan"
+                },
+                {
+                    "source": "templates\/hubnest-contact-us.json",
+                    "name": "Hubnest - Contact us"
+                }
+            ],
+            "filesize": 15525,
+            "dimensions": [
+                721,
+                154
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "logo_femmous.png",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/logo_femmous.png",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                },
+                {
+                    "source": "templates\/hubnest-detail-workspace.json",
+                    "name": "Hubnest - Detail Workspace"
+                },
+                {
+                    "source": "templates\/hubnest-workspaces.json",
+                    "name": "Hubnest - Workspaces"
+                },
+                {
+                    "source": "templates\/hubnest-about-us.json",
+                    "name": "Hubnest - About us"
+                },
+                {
+                    "source": "templates\/hubnest-pricing-plan.json",
+                    "name": "Hubnest - Pricing plan"
+                },
+                {
+                    "source": "templates\/hubnest-contact-us.json",
+                    "name": "Hubnest - Contact us"
+                }
+            ],
+            "filesize": 4671,
+            "dimensions": [
+                283,
+                119
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "logo_fincco_d.png",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/logo_fincco_d.png",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                },
+                {
+                    "source": "templates\/hubnest-detail-workspace.json",
+                    "name": "Hubnest - Detail Workspace"
+                },
+                {
+                    "source": "templates\/hubnest-workspaces.json",
+                    "name": "Hubnest - Workspaces"
+                },
+                {
+                    "source": "templates\/hubnest-about-us.json",
+                    "name": "Hubnest - About us"
+                },
+                {
+                    "source": "templates\/hubnest-pricing-plan.json",
+                    "name": "Hubnest - Pricing plan"
+                },
+                {
+                    "source": "templates\/hubnest-contact-us.json",
+                    "name": "Hubnest - Contact us"
+                }
+            ],
+            "filesize": 5171,
+            "dimensions": [
+                326,
+                125
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "logo_keygenie.png",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/logo_keygenie.png",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage-2.json",
+                    "name": "Hubnest - Homepage 2"
+                },
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                },
+                {
+                    "source": "templates\/hubnest-detail-workspace.json",
+                    "name": "Hubnest - Detail Workspace"
+                },
+                {
+                    "source": "templates\/hubnest-workspaces.json",
+                    "name": "Hubnest - Workspaces"
+                },
+                {
+                    "source": "templates\/hubnest-about-us.json",
+                    "name": "Hubnest - About us"
+                },
+                {
+                    "source": "templates\/hubnest-pricing-plan.json",
+                    "name": "Hubnest - Pricing plan"
+                },
+                {
+                    "source": "templates\/hubnest-contact-us.json",
+                    "name": "Hubnest - Contact us"
+                }
+            ],
+            "filesize": 27802,
+            "dimensions": [
+                599,
+                163
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "group-of-young-japanese-professionals-working-on-laptop-computers-in-a-co-working-space-.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/group-of-young-japanese-professionals-working-on-laptop-computers-in-a-co-working-space--800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                },
+                {
+                    "source": "templates\/hubnest-pricing-plan.json",
+                    "name": "Hubnest - Pricing plan"
+                },
+                {
+                    "source": "templates\/hubnest-faq.json",
+                    "name": "Hubnest - FAQ"
+                },
+                {
+                    "source": "templates\/hubnest-contact-us.json",
+                    "name": "Hubnest - Contact us"
+                }
+            ],
+            "filesize": 191040,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-WGFRY42"
+        },
+        {
+            "filename": "shape_header.png",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/shape_header-800x156.png",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                },
+                {
+                    "source": "templates\/hubnest-detail-workspace.json",
+                    "name": "Hubnest - Detail Workspace"
+                },
+                {
+                    "source": "templates\/hubnest-workspaces.json",
+                    "name": "Hubnest - Workspaces"
+                },
+                {
+                    "source": "templates\/hubnest-about-us.json",
+                    "name": "Hubnest - About us"
+                },
+                {
+                    "source": "templates\/hubnest-pricing-plan.json",
+                    "name": "Hubnest - Pricing plan"
+                },
+                {
+                    "source": "templates\/hubnest-team.json",
+                    "name": "Hubnest - Team"
+                },
+                {
+                    "source": "templates\/hubnest-faq.json",
+                    "name": "Hubnest - FAQ"
+                },
+                {
+                    "source": "templates\/hubnest-contact-us.json",
+                    "name": "Hubnest - Contact us"
+                },
+                {
+                    "source": "templates\/hubnest-single-post.json",
+                    "name": "Hubnest - Single post"
+                },
+                {
+                    "source": "templates\/hubnest-blog-archive.json",
+                    "name": "Hubnest - Blog Archive"
+                }
+            ],
+            "filesize": 9665,
+            "dimensions": [
+                2560,
+                500
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "group-of-young-japanese-professionals-working-on-laptop-computers-in-a-co-working-space-1-1.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/group-of-young-japanese-professionals-working-on-laptop-computers-in-a-co-working-space-1-1-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                },
+                {
+                    "source": "templates\/hubnest-detail-workspace.json",
+                    "name": "Hubnest - Detail Workspace"
+                },
+                {
+                    "source": "templates\/hubnest-workspaces.json",
+                    "name": "Hubnest - Workspaces"
+                },
+                {
+                    "source": "templates\/hubnest-about-us.json",
+                    "name": "Hubnest - About us"
+                },
+                {
+                    "source": "templates\/hubnest-contact-us.json",
+                    "name": "Hubnest - Contact us"
+                }
+            ],
+            "filesize": 161960,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-9JPDQ8N"
+        },
+        {
+            "filename": "three-multicultural-coworkers-in-casualwear-using-mobile-gadgets.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/three-multicultural-coworkers-in-casualwear-using-mobile-gadgets-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-homepage.json",
+                    "name": "Hubnest - Homepage"
+                }
+            ],
+            "filesize": 186358,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-HGX7KEZ"
+        },
+        {
+            "filename": "young-people-business-team-meeting-at-eco-friendly-coworking-space.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/young-people-business-team-meeting-at-eco-friendly-coworking-space-800x532.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-detail-workspace.json",
+                    "name": "Hubnest - Detail Workspace"
+                }
+            ],
+            "filesize": 241179,
+            "dimensions": [
+                1280,
+                851
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-W5VXU4V"
+        },
+        {
+            "filename": "confident-young-asian-woman-smiling-in-a-casual-office-setting-with-a-laptop-.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/confident-young-asian-woman-smiling-in-a-casual-office-setting-with-a-laptop--800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-about-us.json",
+                    "name": "Hubnest - About us"
+                }
+            ],
+            "filesize": 97128,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-TRKEKXL"
+        },
+        {
+            "filename": "trendy-coworking-space.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/trendy-coworking-space-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-pricing-plan.json",
+                    "name": "Hubnest - Pricing plan"
+                }
+            ],
+            "filesize": 107907,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-PB27SML"
+        },
+        {
+            "filename": "1-1.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/1-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-team.json",
+                    "name": "Hubnest - Team"
+                }
+            ],
+            "filesize": 20084,
+            "dimensions": [
+                378,
+                378
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/a-cropped-shot-of-people-from-different-countries--AK3VTBZ"
+        },
+        {
+            "filename": "3.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-team.json",
+                    "name": "Hubnest - Team"
+                }
+            ],
+            "filesize": 20275,
+            "dimensions": [
+                378,
+                378
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/a-cropped-shot-of-people-from-different-countries--AK3VTBZ"
+        },
+        {
+            "filename": "10.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/10.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-team.json",
+                    "name": "Hubnest - Team"
+                }
+            ],
+            "filesize": 24270,
+            "dimensions": [
+                374,
+                374
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/a-cropped-shot-of-people-from-different-countries--AK3VTBZ"
+        },
+        {
+            "filename": "9.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/9.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-team.json",
+                    "name": "Hubnest - Team"
+                }
+            ],
+            "filesize": 22542,
+            "dimensions": [
+                374,
+                374
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/a-cropped-shot-of-people-from-different-countries--AK3VTBZ"
+        },
+        {
+            "filename": "13-1.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/13-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-team.json",
+                    "name": "Hubnest - Team"
+                }
+            ],
+            "filesize": 25005,
+            "dimensions": [
+                376,
+                376
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/a-cropped-shot-of-people-from-different-countries--AK3VTBZ"
+        },
+        {
+            "filename": "2.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-team.json",
+                    "name": "Hubnest - Team"
+                }
+            ],
+            "filesize": 18115,
+            "dimensions": [
+                378,
+                378
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/a-cropped-shot-of-people-from-different-countries--AK3VTBZ"
+        },
+        {
+            "filename": "11.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/11.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-team.json",
+                    "name": "Hubnest - Team"
+                }
+            ],
+            "filesize": 24397,
+            "dimensions": [
+                374,
+                374
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/a-cropped-shot-of-people-from-different-countries--AK3VTBZ"
+        },
+        {
+            "filename": "5-1.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/5-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-team.json",
+                    "name": "Hubnest - Team"
+                }
+            ],
+            "filesize": 22801,
+            "dimensions": [
+                374,
+                374
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/a-cropped-shot-of-people-from-different-countries--AK3VTBZ"
+        },
+        {
+            "filename": "office-life-group-of-young-multiracial-people-sitting-at-the-table-in-coworking-space-and-working.jpg",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/office-life-group-of-young-multiracial-people-sitting-at-the-table-in-coworking-space-and-working-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-error-404.json",
+                    "name": "Hubnest - Error 404"
+                },
+                {
+                    "source": "templates\/hubnest-blog-archive.json",
+                    "name": "Hubnest - Blog Archive"
+                }
+            ],
+            "filesize": 147736,
+            "dimensions": [
+                1280,
+                854
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-F9FY6HC"
+        },
+        {
+            "filename": "logo_hubnest_w.png",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/logo_hubnest_w.png",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-footer.json",
+                    "name": "Hubnest - Footer"
+                }
+            ],
+            "filesize": 10179,
+            "dimensions": [
+                507,
+                133
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "logo_hubnest.png",
+            "thumbnail_url": "http:\/\/preview.creativemox.com\/hubnest\/wp-content\/uploads\/sites\/15\/2024\/12\/logo_hubnest.png",
+            "templates": [
+                {
+                    "source": "templates\/hubnest-header.json",
+                    "name": "Hubnest - Header"
+                }
+            ],
+            "filesize": 10924,
+            "dimensions": [
+                507,
+                133
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        }
+    ]
+}
