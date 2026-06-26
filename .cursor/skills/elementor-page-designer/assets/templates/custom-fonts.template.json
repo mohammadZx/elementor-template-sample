@@ -1,0 +1,35 @@
+[
+  {
+    "ID": 12,
+    "post_title": "iranyekan",
+    "post_content": "",
+    "post_status": "publish",
+    "font_type": {"iranyekan": "custom"},
+    "font_files": [
+      {
+        "font_type": "",
+        "font_weight": "normal",
+        "font_style": "normal",
+        "woff2": {"id": "", "url": "https://example.com/fonts/iranyekan-regular.woff2"},
+        "woff": {"id": "", "url": "https://example.com/fonts/iranyekan-regular.woff"},
+        "ttf": {"id": "", "url": "https://example.com/fonts/iranyekan-regular.ttf"},
+        "svg": {"id": "", "url": ""},
+        "eot": {"id": "", "url": ""}
+      },
+      {
+        "font_type": "",
+        "font_weight": "bold",
+        "font_style": "normal",
+        "woff2": {"id": "", "url": "https://example.com/fonts/iranyekan-bold.woff2"},
+        "woff": {"id": "", "url": "https://example.com/fonts/iranyekan-bold.woff"},
+        "ttf": {"id": "", "url": "https://example.com/fonts/iranyekan-bold.ttf"},
+        "svg": {"id": "", "url": ""},
+        "eot": {"id": "", "url": ""}
+      }
+    ],
+    "font_face": "@font-face {\n\tfont-family: 'iranyekan';\n\tfont-style: normal;\n\tfont-weight: normal;\n\tfont-display: auto;\n\tsrc: url('https://example.com/fonts/iranyekan-regular.woff2') format('woff2'),\n\t\turl('https://example.com/fonts/iranyekan-regular.woff') format('woff'),\n\t\turl('https://example.com/fonts/iranyekan-regular.ttf') format('truetype');\n}\n@font-face {\n\tfont-family: 'iranyekan';\n\tfont-style: normal;\n\tfont-weight: bold;\n\tfont-display: auto;\n\tsrc: url('https://example.com/fonts/iranyekan-bold.woff2') format('woff2'),\n\t\turl('https://example.com/fonts/iranyekan-bold.woff') format('woff'),\n\t\turl('https://example.com/fonts/iranyekan-bold.ttf') format('truetype');\n}\n",
+    "font_variables": [],
+    "font_variable_ranges": [],
+    "attachments": []
+  }
+]

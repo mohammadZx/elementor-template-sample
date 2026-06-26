@@ -1,0 +1,20 @@
+{
+  "id": "btn0001",
+  "elType": "widget",
+  "widgetType": "button",
+  "isInner": false,
+  "settings": {
+    "text": "Get started",
+    "link": {"url": "#", "is_external": "", "nofollow": ""},
+    "selected_icon": {"value": "fas fa-arrow-right", "library": "fa-solid"},
+    "icon_align": "row-reverse",
+    "align": "right",
+    "size": "md",
+    "__globals__": {
+      "typography_typography": "globals/typography?id=accent",
+      "button_text_color": "globals/colors?id=secondary",
+      "background_color": "globals/colors?id=primary"
+    }
+  },
+  "elements": []
+}

@@ -1,0 +1,58 @@
+{
+  "version": "0.4",
+  "title": "Header",
+  "type": "section",
+  "metadata": {
+    "template_type": "section-header",
+    "include_in_zip": "1",
+    "elementor_pro_required": null
+  },
+  "content": [
+    {
+      "id": "hdrwrap1",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {"unit": "px", "size": 1290, "sizes": []},
+        "flex_direction": "row",
+        "flex_justify_content": "space-between",
+        "flex_align_items": "center",
+        "padding": {"unit": "px", "top": "16", "right": "0", "bottom": "16", "left": "0", "isLinked": false},
+        "__globals__": {"background_color": "globals/colors?id=secondary"}
+      },
+      "elements": [
+        {
+          "id": "hdrlogo1",
+          "elType": "widget",
+          "widgetType": "image",
+          "isInner": false,
+          "settings": {
+            "image": {"url": "https://via.placeholder.com/160x40?text=Logo", "id": "", "size": ""},
+            "image_size": "full",
+            "link_to": "custom",
+            "link": {"url": "/", "is_external": "", "nofollow": ""}
+          },
+          "elements": []
+        },
+        {
+          "id": "hdrnav01",
+          "elType": "widget",
+          "widgetType": "nav-menu",
+          "isInner": false,
+          "settings": {
+            "menu": "main-menu",
+            "layout": "horizontal",
+            "align_items": "flex-end",
+            "__globals__": {
+              "color_menu_item": "globals/colors?id=accent",
+              "color_menu_item_hover": "globals/colors?id=primary"
+            }
+          },
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "page_settings": {}
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ils0001",
+  "elType": "widget",
+  "widgetType": "icon-list",
+  "isInner": false,
+  "settings": {
+    "icon_list": [
+      {"text": "First list item", "selected_icon": {"value": "fas fa-check", "library": "fa-solid"}, "_id": "li00001"},
+      {"text": "Second list item", "selected_icon": {"value": "fas fa-check", "library": "fa-solid"}, "_id": "li00002"},
+      {"text": "Third list item", "selected_icon": {"value": "fas fa-check", "library": "fa-solid"}, "_id": "li00003"}
+    ],
+    "space_between": {"unit": "px", "size": 12, "sizes": []},
+    "__globals__": {
+      "icon_color": "globals/colors?id=primary",
+      "text_color": "globals/colors?id=text"
+    }
+  },
+  "elements": []
+}
