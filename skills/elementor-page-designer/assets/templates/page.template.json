@@ -1,0 +1,97 @@
+{
+  "version": "0.4",
+  "title": "Home",
+  "type": "page",
+  "metadata": {
+    "template_type": "single-page",
+    "include_in_zip": "1",
+    "elementor_pro_required": null,
+    "wp_page_template": "default"
+  },
+  "content": [
+    {
+      "id": "herowrp1",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "min_height": {"unit": "vh", "size": 90, "sizes": []},
+        "flex_direction": "column",
+        "flex_justify_content": "center",
+        "flex_align_items": "center",
+        "padding": {"unit": "px", "top": "120", "right": "0", "bottom": "120", "left": "0", "isLinked": false},
+        "padding_mobile": {"unit": "px", "top": "64", "right": "16", "bottom": "64", "left": "16", "isLinked": false},
+        "background_background": "classic",
+        "__globals__": {"background_color": "globals/colors?id=secondary"}
+      },
+      "elements": [
+        {
+          "id": "heroinr1",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "boxed",
+            "boxed_width": {"unit": "px", "size": 900, "sizes": []},
+            "flex_direction": "column",
+            "flex_gap": {"unit": "px", "size": 24, "top": "24", "right": "0", "bottom": "24", "left": "0", "isLinked": true},
+            "flex_align_items": "center"
+          },
+          "elements": [
+            {
+              "id": "herohdg1",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Your headline goes here",
+                "header_size": "h1",
+                "align": "center",
+                "__globals__": {
+                  "typography_typography": "globals/typography?id=primary",
+                  "title_color": "globals/colors?id=accent"
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "herotxt1",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>A short supporting subheadline that explains the value proposition.</p>",
+                "align": "center",
+                "__globals__": {
+                  "text_color": "globals/colors?id=text",
+                  "typography_typography": "globals/typography?id=text"
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "herobtn1",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Get started",
+                "link": {"url": "#", "is_external": "", "nofollow": ""},
+                "align": "center",
+                "size": "lg",
+                "__globals__": {
+                  "typography_typography": "globals/typography?id=accent",
+                  "button_text_color": "globals/colors?id=secondary",
+                  "background_color": "globals/colors?id=primary"
+                }
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  }
+}
