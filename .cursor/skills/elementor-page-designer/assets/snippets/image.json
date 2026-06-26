@@ -1,0 +1,13 @@
+{
+  "id": "img0001",
+  "elType": "widget",
+  "widgetType": "image",
+  "isInner": false,
+  "settings": {
+    "image": {"url": "https://via.placeholder.com/800x600", "id": "", "size": ""},
+    "image_size": "full",
+    "link_to": "none",
+    "align": "center"
+  },
+  "elements": []
+}

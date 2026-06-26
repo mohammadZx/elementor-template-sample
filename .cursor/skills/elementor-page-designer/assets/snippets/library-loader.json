@@ -1,0 +1,10 @@
+{
+  "id": "lib0001",
+  "elType": "widget",
+  "widgetType": "html",
+  "isInner": false,
+  "settings": {
+    "html": "<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css\">\n<script src=\"https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js\" defer></script>\n<script>window.addEventListener('load',function(){if(window.AOS){AOS.init({duration:700,once:true});}});</script>"
+  },
+  "elements": []
+}
